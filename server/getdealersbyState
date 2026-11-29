@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dealerships</title>
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">Dealerships</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="/">Home</a>
+                <a class="nav-link" href="/about">About Us</a>
+                <a class="nav-link" href="/contact">Contact Us</a>
+            </div>
+
+            <span class="navbar-text text-white">
+                
+                    Guest
+                    <a class="btn btn-sm btn-primary ms-2" href="/admin/">Login</a>
+                
+            </span>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <h1 class="mb-4">Available Dealerships</h1>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Dealer Name</th>
+                        <th>City</th>
+                        <th>Address</th>
+                        <th>Zip</th>
+                        <th>State</th>
+                        
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>8</td>
+                        <td>Bytecard Car Dealership</td>
+                        <td>Topeka</td>
+                        <td>288 Larry Place</td>
+                        <td>66642</td>
+                        <td>Kansas</td>
+
+                        
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>
